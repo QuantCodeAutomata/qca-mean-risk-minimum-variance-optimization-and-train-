@@ -1,0 +1,22 @@
+{
+  "skfolio_version": "0.6.0",
+  "dataset": "load_sp500_dataset (bundled)",
+  "input_shape": [
+    8312,
+    20
+  ],
+  "walk_forward_train_size": 252,
+  "walk_forward_test_size": 60,
+  "n_folds": 134,
+  "stacking_base_estimators": [
+    "InverseVolatility",
+    "MeanRisk(CVaR)",
+    "HierarchicalRiskParity"
+  ],
+  "stacking_final_estimator": "MeanRisk(CVaR)",
+  "benchmark": "EqualWeighted",
+  "stacking_sharpe": 0.9877982746733425,
+  "benchmark_sharpe": 0.9978479164555973,
+  "stacking_mean_return": 0.15464426631624353,
+  "benchmark_mean_return": 0.18819747752824617
+}

@@ -1,0 +1,56 @@
+{
+  "skfolio_version": "0.6.0",
+  "experiment_status": "PARTIAL/ILLUSTRATIVE",
+  "reason": "skfolio 0.6.0 does not include VineCopula/SyntheticData. Copula modeling implemented from scratch using scipy.stats.",
+  "asset_subset": [
+    "AAPL",
+    "JPM"
+  ],
+  "n_historical_observations": 8312,
+  "date_range": {
+    "start": "1990-01-03",
+    "end": "2022-12-28"
+  },
+  "marginals": {
+    "AAPL": {
+      "loc": 0.0011233574570902395,
+      "scale": 0.02734740931757761
+    },
+    "JPM": {
+      "loc": 0.0007146738446488357,
+      "scale": 0.023601819097620064
+    }
+  },
+  "gaussian_copula": {
+    "correlation_matrix": [
+      [
+        1.0,
+        0.30241737377353217
+      ],
+      [
+        0.3024173737735322,
+        1.0
+      ]
+    ]
+  },
+  "student_t_copula": {
+    "correlation_matrix": [
+      [
+        1.0,
+        0.2107173904156754
+      ],
+      [
+        0.2107173904156754,
+        0.9999999999999998
+      ]
+    ],
+    "degrees_of_freedom": 5.0
+  },
+  "tail_dependence": {
+    "lower_tail_dependence": 0.1347449470644851,
+    "upper_tail_dependence": 0.1395572666025024,
+    "tail_quantile": 0.05
+  },
+  "n_synthetic_samples": 5000,
+  "stress_quantile": 0.05
+}

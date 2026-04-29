@@ -1,0 +1,41 @@
+{
+  "skfolio_version": "0.6.0",
+  "asset_dataset": "load_sp500_dataset (bundled)",
+  "factor_dataset": "load_factors_dataset (bundled)",
+  "n_assets": 20,
+  "n_factors": 5,
+  "factor_names": [
+    "MTUM",
+    "QUAL",
+    "SIZE",
+    "USMV",
+    "VLUE"
+  ],
+  "aligned_n_observations": 2263,
+  "X_train_shape": [
+    1810,
+    20
+  ],
+  "X_test_shape": [
+    453,
+    20
+  ],
+  "y_train_shape": [
+    1810,
+    5
+  ],
+  "y_test_shape": [
+    453,
+    5
+  ],
+  "model_config": {
+    "risk_measure": "variance",
+    "objective": "minimize_risk",
+    "efficient_frontier_size": 100,
+    "max_weights_AAPL": 0.2,
+    "l2_coef": 0.01,
+    "prior_estimator": "FactorModel",
+    "loading_matrix_estimator": "LoadingMatrixRegression",
+    "linear_regressor": "Ridge(alpha=0.1)"
+  }
+}

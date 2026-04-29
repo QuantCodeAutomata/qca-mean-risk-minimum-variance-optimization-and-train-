@@ -1,0 +1,42 @@
+{
+  "skfolio_version": "0.6.0",
+  "dataset": "load_sp500_dataset (bundled)",
+  "n_assets": 20,
+  "n_price_observations": 8313,
+  "price_date_start": "1990-01-02",
+  "price_date_end": "2022-12-28",
+  "n_return_observations": 8312,
+  "return_date_start": "1990-01-03",
+  "return_date_end": "2022-12-28",
+  "X_train_shape": [
+    6649,
+    20
+  ],
+  "X_test_shape": [
+    1663,
+    20
+  ],
+  "train_split_idx": 6649,
+  "test_split_idx_start": 6649,
+  "model_config": {
+    "risk_measure": "variance",
+    "objective": "minimize_risk",
+    "efficient_frontier_size": 100,
+    "max_weights_AAPL": 0.2,
+    "l2_coef": 0.01,
+    "min_weights_default": 0.0,
+    "max_weights_default": 1.0,
+    "note": "Paper formulas use excess returns; implementation uses raw returns via prices_to_returns() as shown in paper examples."
+  },
+  "overfitting_assessment": {
+    "train_mean_annualised_avg": 0.1911480605418609,
+    "test_mean_annualised_avg": 0.19702364735099603,
+    "train_variance_annualised_avg": 0.035898525600276836,
+    "test_variance_annualised_avg": 0.03701186631554505,
+    "mean_diff_avg (train-test)": -0.005875586809135144,
+    "var_diff_avg (train-test)": -0.0011133407152682157,
+    "pct_portfolios_train_higher_return": 0.0,
+    "pct_portfolios_train_lower_variance": 100.0,
+    "qualitative_claim_supported": true
+  }
+}

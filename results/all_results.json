@@ -1,0 +1,41 @@
+{
+  "exp1": {
+    "train_mean_annualised_avg": 0.1911480605418609,
+    "test_mean_annualised_avg": 0.19702364735099603,
+    "train_variance_annualised_avg": 0.035898525600276836,
+    "test_variance_annualised_avg": 0.03701186631554505,
+    "mean_diff_avg (train-test)": -0.005875586809135144,
+    "var_diff_avg (train-test)": -0.0011133407152682157,
+    "pct_portfolios_train_higher_return": 0.0,
+    "pct_portfolios_train_lower_variance": 100.0,
+    "qualitative_claim_supported": true,
+    "status": "SUCCESS"
+  },
+  "exp2": {
+    "factor_model_fit_success": true,
+    "n_frontier_portfolios": 100,
+    "n_factors": 5,
+    "ridge_alpha": 0.1,
+    "status": "SUCCESS"
+  },
+  "exp3": {
+    "n_folds": 134,
+    "stacking_annualized_sharpe": 0.9877982746733425,
+    "benchmark_annualized_sharpe": 0.9978479164555973,
+    "walk_forward_operational": true,
+    "status": "SUCCESS"
+  },
+  "exp4": {
+    "experiment_status": "PARTIAL/ILLUSTRATIVE",
+    "assets": [
+      "AAPL",
+      "JPM"
+    ],
+    "gaussian_correlation": 0.30241737377353217,
+    "student_t_correlation": 0.2107173904156754,
+    "lower_tail_dependence": 0.1347449470644851,
+    "upper_tail_dependence": 0.1395572666025024,
+    "n_synthetic_samples": 5000,
+    "status": "SUCCESS"
+  }
+}
